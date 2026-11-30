@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "bse_result_calendar": [],
   "fo_oi_pcr": {
     "360ONE": {
@@ -61032,12 +61032,12 @@
     }
   ],
   "fetch_log": [
-    "[2026-11-28T23:50:06.615867] === Run started for 2026-11-29 ===",
-    "[2026-11-28T23:50:08.351650] BSE result calendar fetch FAILED: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnBoardMeeting/w?scripcode=&strSearch=R&strType=F&strFrom=20261129&strTo=20261213",
-    "[2026-11-28T23:50:10.382068] NSE bhavcopy: 3572 rows fetched for 2026-11-27",
-    "[2026-11-28T23:50:11.854060] F&O symbol master list: 218 symbols",
-    "[2026-11-28T23:51:04.702327] F&O OI/PCR: fetched for 60 symbols",
-    "[2026-11-28T23:51:06.419797] Bulk deals fetch FAILED: response wasn't JSON (got text/html) -- likely blocked by NSE's bot protection",
-    "[2026-11-28T23:51:06.820505] Block deals fetch FAILED: response wasn't JSON (got text/html) -- likely blocked by NSE's bot protection"
+    "[2026-11-30T00:34:46.859818] === Run started for 2026-11-30 ===",
+    "[2026-11-30T00:34:48.561515] BSE result calendar fetch FAILED: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnBoardMeeting/w?scripcode=&strSearch=R&strType=F&strFrom=20261130&strTo=20261214",
+    "[2026-11-30T00:34:50.371011] NSE bhavcopy: 3572 rows fetched for 2026-11-27",
+    "[2026-11-30T00:34:52.212541] F&O symbol master list: 218 symbols",
+    "[2026-11-30T00:35:47.067664] F&O OI/PCR: fetched for 60 symbols",
+    "[2026-11-30T00:35:49.677508] Bulk deals fetch FAILED: response wasn't JSON (got text/html) -- likely blocked by NSE's bot protection",
+    "[2026-11-30T00:35:50.017007] Block deals fetch FAILED: response wasn't JSON (got text/html) -- likely blocked by NSE's bot protection"
   ]
 }
